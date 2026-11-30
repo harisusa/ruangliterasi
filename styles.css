@@ -356,9 +356,9 @@ h2 {
 
 .about-layout {
   display: grid;
-  grid-template-columns: minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
   align-items: start;
-  gap: 0;
+  gap: clamp(1.5rem, 4vw, 3rem);
 }
 
 .about-copy {
@@ -366,8 +366,8 @@ h2 {
 }
 
 .about-art {
-  width: min(100%, 65ch);
-  margin: 2rem 0 0;
+  width: 100%;
+  margin: 0;
 }
 
 .about-art img {
@@ -412,6 +412,15 @@ h2 {
     min-height: auto;
     grid-template-columns: 1fr;
     gap: 2rem;
+  }
+
+  .about-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .about-art {
+    width: min(100%, 65ch);
+    margin: 1.5rem auto 0;
   }
 
   .learning-illustration {
