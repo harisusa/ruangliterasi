@@ -356,7 +356,7 @@ h2 {
 
 .about-layout {
   display: grid;
-  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
   align-items: start;
   gap: clamp(1.5rem, 4vw, 3rem);
 }
