@@ -365,6 +365,10 @@ h2 {
   min-width: 0;
 }
 
+.about-copy p {
+  text-align: justify;
+}
+
 .about-art {
   width: 100%;
   margin: 0;
