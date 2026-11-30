@@ -367,6 +367,7 @@ h2 {
 
 .about-copy p {
   text-align: justify;
+  text-align-last: justify;
 }
 
 .about-art {
