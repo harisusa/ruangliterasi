@@ -402,6 +402,46 @@ h2 {
   margin-top: 0.5rem;
 }
 
+.hlt-map-table-wrapper {
+  overflow-x: auto;
+  margin-bottom: 1.25rem;
+}
+
+.hlt-map-table {
+  width: 100%;
+  min-width: 700px;
+  border-collapse: collapse;
+  color: #526078;
+}
+
+.hlt-map-table th,
+.hlt-map-table td {
+  padding: 0.75rem;
+  border: 1px solid #d5dbe5;
+  text-align: left;
+  vertical-align: top;
+}
+
+.hlt-map-table th {
+  background: #f3f6fb;
+  color: #17243b;
+}
+
+.hlt-map-table ol,
+.hlt-map-table ul {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.hlt-map-table ol ol,
+.hlt-map-table ol ul {
+  margin-top: 0.35rem;
+}
+
+.hlt-download-link {
+  display: inline-block;
+}
+
 .teacher-hlt-card h2 {
   margin: 0 0 0.75rem;
   font-size: 1.25rem;
