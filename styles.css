@@ -382,6 +382,7 @@ h2 {
   max-width: none;
   margin: 0 0 1.25rem;
   color: #526078;
+  text-align: justify;
 }
 
 .content-section .teacher-hlt-card a {
