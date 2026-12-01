@@ -388,6 +388,12 @@ h2 {
   margin-top: 1.5rem;
 }
 
+.content-section .hlt-1-map {
+  display: block;
+  height: auto;
+  margin-top: 1.5rem;
+}
+
 .hlt-1-objectives h2:not(:first-child) {
   margin-top: 1.5rem;
 }
@@ -417,13 +423,13 @@ h2 {
 .hlt-map-table th,
 .hlt-map-table td {
   padding: 0.75rem;
-  border: 1px solid #d5dbe5;
+  border: 1px solid #718096;
   text-align: left;
   vertical-align: top;
 }
 
 .hlt-map-table th {
-  background: #f3f6fb;
+  background: #e8edf5;
   color: #17243b;
 }
 
