@@ -365,29 +365,34 @@ h2 {
 
 .content-section .teacher-hlt-card {
   display: flex;
-  min-height: 8rem;
-  align-items: center;
-  justify-content: center;
+  height: 100%;
+  flex-direction: column;
   padding: 1.5rem;
   border: 1px solid #e6e9ef;
   border-radius: 0.75rem;
-  background: #f8faff;
-  color: #2457d6;
-  text-align: center;
-  text-decoration: none;
-  transition: border-color 160ms ease, box-shadow 160ms ease, transform 160ms ease;
-}
-
-.content-section .teacher-hlt-card:hover {
-  transform: translateY(-2px);
-  border-color: #2457d6;
-  box-shadow: 0 8px 18px rgb(23 32 51 / 8%);
-  text-decoration: none;
+  background: #ffffff;
 }
 
 .teacher-hlt-card h2 {
-  margin: 0;
+  margin: 0 0 0.75rem;
   font-size: 1.25rem;
+}
+
+.content-section .teacher-hlt-card p {
+  max-width: none;
+  margin: 0 0 1.25rem;
+  color: #526078;
+}
+
+.content-section .teacher-hlt-card a {
+  align-self: flex-start;
+  margin-top: auto;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.content-section .teacher-hlt-card a:hover {
+  text-decoration: underline;
 }
 
 @media (max-width: 600px) {
