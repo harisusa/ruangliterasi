@@ -363,6 +363,15 @@ h2 {
   list-style: none;
 }
 
+.teacher-hlt-grid__assessment {
+  grid-column: 1 / -1;
+}
+
+.teacher-hlt-grid__assessment .teacher-hlt-card {
+  width: calc(50% - 0.5rem);
+  margin-inline: auto;
+}
+
 .content-section .teacher-hlt-card {
   display: flex;
   height: 100%;
@@ -399,6 +408,10 @@ h2 {
 @media (max-width: 600px) {
   .teacher-hlt-grid {
     grid-template-columns: 1fr;
+  }
+
+  .teacher-hlt-grid__assessment .teacher-hlt-card {
+    width: 100%;
   }
 }
 
