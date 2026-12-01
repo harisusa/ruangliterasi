@@ -431,6 +431,8 @@ h2 {
 .hlt-map-table th {
   background: #e8edf5;
   color: #17243b;
+  text-align: center;
+  vertical-align: middle;
 }
 
 .hlt-map-table ol,
