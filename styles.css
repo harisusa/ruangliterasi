@@ -382,6 +382,26 @@ h2 {
   background: #ffffff;
 }
 
+.content-section .hlt-1-objectives {
+  display: block;
+  height: auto;
+  margin-top: 1.5rem;
+}
+
+.hlt-1-objectives h2:not(:first-child) {
+  margin-top: 1.5rem;
+}
+
+.hlt-1-objectives ul {
+  margin: 0;
+  padding-left: 1.5rem;
+  color: #526078;
+}
+
+.hlt-1-objectives li + li {
+  margin-top: 0.5rem;
+}
+
 .teacher-hlt-card h2 {
   margin: 0 0 0.75rem;
   font-size: 1.25rem;
@@ -403,6 +423,13 @@ h2 {
 
 .content-section .teacher-hlt-card a:hover {
   text-decoration: underline;
+}
+
+@media print {
+  .hlt-1-objectives {
+    break-before: page;
+    page-break-before: always;
+  }
 }
 
 @media (max-width: 600px) {
