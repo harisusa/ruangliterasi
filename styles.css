@@ -343,6 +343,11 @@ h2 {
   background: #1946b9;
 }
 
+.button:disabled {
+  background: #718096;
+  cursor: not-allowed;
+}
+
 .content-section {
   padding-block: 4rem;
   border-top: 1px solid #e6e9ef;
