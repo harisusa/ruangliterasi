@@ -394,6 +394,12 @@ h2 {
   margin-top: 1.5rem;
 }
 
+.content-section .hlt-1-rpp {
+  display: block;
+  height: auto;
+  margin-top: 1.5rem;
+}
+
 .hlt-1-objectives h2:not(:first-child) {
   margin-top: 1.5rem;
 }
