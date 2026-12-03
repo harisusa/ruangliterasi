@@ -431,6 +431,14 @@ h2 {
   color: #526078;
 }
 
+.hlt-3-rpp-summary-table {
+  table-layout: fixed;
+}
+
+.hlt-3-rpp-summary-table col:first-child {
+  width: 21.15%;
+}
+
 .hlt-map-table th,
 .hlt-map-table td {
   padding: 0.75rem;
