@@ -448,6 +448,14 @@ h2 {
   color: #526078;
 }
 
+.student-lkpd-card .hlt-map-table {
+  table-layout: fixed;
+}
+
+.student-lkpd-card .hlt-map-table th:first-child {
+  width: 54.7%;
+}
+
 .hlt-3-rpp-summary-table {
   table-layout: fixed;
 }
